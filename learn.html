@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>تعلم الموسيقى | MOSIQATI</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<div class="top-bar" data-ar="🎵 توصيل داخل الاردن | عروض خاصة | استشارات وصيانة" data-en="🎵 Delivery in Jordan | Special offers | Advice and maintenance">🎵 توصيل داخل الاردن | عروض خاصة | استشارات وصيانة</div> <!-- شريط علوي مثل مواقع المتاجر الاحترافية -->
+<header class="site-header"> <!-- بداية الهيدر الثابت -->
+  <a class="brand" href="index.html" onclick="playClick()"> <!-- رابط الشعار يرجع للرئيسية -->
+    <img src="assets/logopng.png" alt="شعار موسيقاتي"> <!-- صورة الشعار -->
+    <span data-ar="موسيقاتي" data-en="MOSIQATI">موسيقاتي</span> <!-- اسم المتجر بلغتين -->
+  </a> <!-- نهاية الشعار -->
+  <input id="searchBox" class="search" type="search" onkeyup="searchCards()" placeholder="ابحث عن منتج او خدمة" data-ph-ar="ابحث عن منتج او خدمة" data-ph-en="Search for product or service"> <!-- مربع البحث -->
+  <button class="menu-btn" onclick="toggleMenu();playClick()">☰</button> <!-- زر قائمة الجوال -->
+  <nav id="mainNav" class="main-nav"> <!-- روابط التنقل -->
+    <a href="index.html" onclick="playClick()" data-ar="الرئيسية" data-en="Home">الرئيسية</a> <!-- رابط الرئيسية -->
+    <a href="store.html" onclick="playClick()" data-ar="المتجر" data-en="Store">المتجر</a> <!-- رابط المتجر -->
+    <a href="gifts.html" onclick="playClick()" data-ar="الهدايا" data-en="Gifts">الهدايا</a> <!-- رابط الهدايا -->
+    <a href="learn.html" onclick="playClick()" data-ar="تعلم الموسيقى" data-en="Learn Music">تعلم الموسيقى</a>
+    <a href="offers.html" onclick="playClick()" data-ar="العروض" data-en="Offers">العروض</a> <!-- رابط العروض -->
+    <a href="services.html" onclick="playClick()" data-ar="الخدمات" data-en="Services">الخدمات</a> <!-- رابط الخدمات -->
+    <a href="about.html" onclick="playClick()" data-ar="من نحن" data-en="About">من نحن</a> <!-- رابط من نحن -->
+    <a href="contact.html" onclick="playClick()" data-ar="تواصل معنا" data-en="Contact">تواصل معنا</a> <!-- رابط التواصل -->
+    <a href="cart.html" onclick="playClick()" data-ar="السلة 🛒" data-en="Cart 🛒">السلة 🛒 <b id="cartCount">0</b></a> <!-- رابط السلة مع العدد -->
+  </nav> <!-- نهاية روابط التنقل -->
+</header> <!-- نهاية الهيدر -->
+<div class="tool-row"> <!-- شريط ادوات التحكم المطلوبة -->
+  <button onclick="toggleTheme();playClick()" data-ar="ليلي نهاري" data-en="Dark Light">ليلي نهاري</button> <!-- زر الوضع الليلي والنهاري -->
+  <button onclick="setLang('ar');playClick()">عربي</button> <!-- زر اللغة العربية -->
+  <button onclick="setLang('en');playClick()">English</button> <!-- زر اللغة الانجليزية -->
+  <button onclick="changeFont(1);playClick()">A+</button> <!-- زر تكبير الخط -->
+  <button onclick="changeFont(-1);playClick()">A-</button> <!-- زر تصغير الخط -->
+</div> <!-- نهاية شريط الادوات -->
+<main class="container">
+
+<section class="page-head">
+    <img src="assets/banner.jpg.jpeg" alt="Music Banner"
+    style="width:100%;border-radius:20px;">
+    
+<h2 data-ar="تعلم الموسيقى معنا"
+    data-en="Learn Music With Us">
+    تعلم الموسيقى معنا
+</h2>
+
+<p data-ar="اختر الآلة الموسيقية التي ترغب بتعلمها واحجز حصتك الأولى."
+   data-en="Choose the instrument you want to learn and book your first lesson.">
+   اختر الآلة الموسيقية التي ترغب بتعلمها واحجز حصتك الأولى.
+</p>
+</section>
+
+<section class="grid four">
+
+<div class="card">
+    <img src="assets/piano.jpg.jpg" alt="Piano">
+    <h3 data-ar="البيانو"
+    data-en="Piano">
+    البيانو
+</h3>
+
+<p data-ar="تعلم العزف من الأساسيات حتى الاحتراف."
+   data-en="Learn piano from beginner to advanced level.">
+   تعلم العزف من الأساسيات حتى الاحتراف.
+</p>
+</div>
+
+<div class="card">
+    <img src="assets/guitar.jpg.jpg" alt="Guitar">
+    <h3 data-ar="الجيتار"
+    data-en="Guitar">
+    الجيتار
+</h3>
+
+<p data-ar="تعلم الجيتار الكلاسيكي والأكوستيك."
+   data-en="Learn classical and acoustic guitar.">
+   تعلم الجيتار الكلاسيكي والأكوستيك.
+</p>
+</div>
+
+<div class="card">
+    <img src="assets/drums.jpg.jpg" alt="Drums">
+    <h3 data-ar="الطبول"
+    data-en="Drums">
+    الطبول
+</h3>
+
+<p data-ar="إيقاعات وتمارين عملية للمبتدئين."
+   data-en="Rhythm and practical exercises for beginners.">
+   إيقاعات وتمارين عملية للمبتدئين.
+</p>
+</div>
+
+<div class="card">
+    <img src="assets/flute.jpg.jpeg" alt="Flute">
+    <h3 data-ar="الفلوت"
+    data-en="Flute">
+    الفلوت
+</h3>
+
+<p data-ar="تعلم أساسيات النفخ وقراءة النوتة."
+   data-en="Learn flute basics and music reading.">
+   تعلم أساسيات النفخ وقراءة النوتة.
+</p>
+</div>
+
+</section>
+
+<section class="section-card">
+
+<h2 data-ar="احجز درساً الآن"
+    data-en="Book a Lesson Now">
+    احجز درساً الآن
+</h2>
+
+<form>
+
+<input type="text"
+       placeholder="الاسم الكامل"
+       data-ph-ar="الاسم الكامل"
+       data-ph-en="Full Name">
+
+<input type="email"
+       placeholder="البريد الإلكتروني"
+       data-ph-ar="البريد الإلكتروني"
+       data-ph-en="Email Address">
+
+<select>
+<option value=""
+        data-ar="اختر آلة"
+        data-en="Choose Instrument">
+        اختر آلة
+</option>
+
+<option value="piano"
+        data-ar="بيانو"
+        data-en="Piano">
+        بيانو
+</option>
+
+<option value="guitar"
+        data-ar="جيتار"
+        data-en="Guitar">
+        جيتار
+</option>
+
+<option value="drums"
+        data-ar="طبول"
+        data-en="Drums">
+        طبول
+</option>
+
+<option value="flute"
+        data-ar="فلوت"
+        data-en="Flute">
+        فلوت
+</option>
+</select>
+
+<textarea
+data-ph-ar="ملاحظات إضافية"
+data-ph-en="Additional Notes"
+placeholder="ملاحظات إضافية"></textarea>
+
+<button
+data-ar="إرسال الطلب"
+data-en="Send Request">
+إرسال الطلب
+</button>
+
+</form>
+
+</section>
+
+<section class="section-card">
+
+<h2 data-ar="مدرسونا" data-en="Our Teachers">مدرسونا</h2>
+
+<div class="grid three">
+
+<div class="card">
+    <img src="assets\Teacher1.jpg" alt="أحمد">
+<h3 data-ar="أحمد" data-en="Ahmed">أحمد</h3>
+
+<p
+data-ar="مدرس بيانو بخبرة 8 سنوات."
+data-en="Piano teacher with 8 years experience.">
+مدرس بيانو بخبرة 8 سنوات.
+</p>
+</div>
+
+<div class="card">
+    <img src="assets\Teacher2.jpg" alt="محمد">
+<h3 data-ar="محمد" data-en="Mohammad">محمد</h3>
+
+<p
+data-ar="مدرس جيتار وعزف جماعي."
+data-en="Guitar and ensemble teacher.">
+مدرس جيتار وعزف جماعي.
+</p>
+</div>
+
+<div class="card">
+    <img src="assets\Teacher3.png" alt="سارة">
+<h3 data-ar="سارة" data-en="Sarah">سارة</h3>
+
+<p
+data-ar="مدرسة فلوت ونظرية موسيقية."
+data-en="Flute and Music Theory Teacher.">
+مدرسة فلوت ونظرية موسيقية.
+</p>
+</div>
+
+</div>
+
+</section>
+
+</main>
+
+<footer class="footer">
+
+<h2>MOSIQATI</h2>
+
+<p>
+تعلم الموسيقى بطريقة حديثة وممتعة.
+</p>
+
+<div class="social">
+
+<a href="https://www.facebook.com/share/18qaBkZf11/?mibextid=wwXIfr" target="_blank">
+Facebook
+</a>
+
+<a href="https://www.instagram.com/mosiqatistore?igsh=MWJnamkwNDJ2cTZsMA%3D%3D&utm_source=qr" target="_blank">
+Instagram
+</a>
+
+<a href="https://wa.me/962782572103" target="_blank">
+WhatsApp
+</a>
+
+</div>
+
+</footer>
+<script src="script.js"></script>
+
+</body>
+</html>
